@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John Paul G Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* single column, section list, project grid */
+:root{--bg:#f7f9fb;--card:#fff;--fg:#14212e;--muted:#536475;--line:#d9e1e9;--accent:#0b6e75}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f161d;--card:#17212a;--fg:#e8eef3;--muted:#9dafbd;--line:#293743;--accent:#5fc7cc;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f161d;--card:#17212a;--fg:#e8eef3;--muted:#9dafbd;--line:#293743;--accent:#5fc7cc;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
+.wrap{max-width:900px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.2;text-wrap:balance}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;padding-block:20px;border-bottom:1px solid var(--line)}
+nav a{color:var(--muted);text-decoration:none;font-weight:500}
+a:hover{color:var(--accent)} :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header{padding-block:64px 40px}
+h1{font-size:clamp(2.4rem,8vw,4rem)}
+.role{color:var(--accent);font-weight:600;margin:8px 0 18px}
+header p{max-width:62ch}
+section{padding-block:40px;border-top:1px solid var(--line);scroll-margin-top:16px}
+h2{font-size:1.6rem;margin-bottom:22px}
+h3{font-size:1.1rem}
+ul{list-style:none}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags li{border:1px solid var(--line);border-radius:6px;padding:3px 10px;font-size:.88rem;background:var(--card)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:10px}
+article:last-child:nth-child(odd){grid-column:1/-1}
+article p,.rows p,.rows span{color:var(--muted)}
+article .tags{margin-top:auto}
+.rows li{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 24px;padding-block:14px;border-bottom:1px solid var(--line)}
+.rows li:last-child{border:0}
+.sub{margin:22px 0 10px}
+.contact p{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:10px;overflow-wrap:anywhere}
+button{font:inherit;font-size:.85rem;background:var(--card);color:var(--accent);border:1px solid var(--line);border-radius:6px;padding:3px 12px;cursor:pointer}
+footer{padding-block:28px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<header><h1>John Paul G</h1><p class="role">B.Tech student, Artificial Intelligence &amp; Data Science</p>
+<p>I have hands-on experience in full-stack web development, machine learning, data analytics, UI/UX design and IoT, and I have built practical web and AI projects using modern tools and APIs. I am seeking an entry-level opportunity to contribute my skills, learn quickly and grow with a professional team.</p></header>
+<section id="projects"><h2>Projects</h2><div class="grid"><article><h3>AI Chatbot with Gemini API</h3><p>An AI-powered chatbot that gives natural-language responses and supports interactive conversations.</p><ul class="tags"><li>Gemini API</li><li>AI</li></ul></article><article><h3>Inventory Management System</h3><p>A full-stack application to manage products, stock levels and inventory records through an organized dashboard.</p><ul class="tags"><li>Full stack</li><li>Dashboard</li></ul></article><article><h3>Department Symposium Website</h3><p>A web application for symposium event registration and management.</p><ul class="tags"><li>MERN</li><li>Web</li></ul></article><article><h3>AI Crop Yield Prediction</h3><p>A machine-learning model that predicts crop yield from agricultural data.</p><ul class="tags"><li>Machine learning</li><li>Data</li></ul></article><article><h3>YOLO Object Detection</h3><p>Real-time object detection and identification using the YOLO algorithm.</p><ul class="tags"><li>YOLO</li><li>Computer vision</li></ul></article></div></section>
+<section id="experience"><h2>Internships</h2><ul class="rows"><li><div><h3>Full Stack Development Intern</h3><p>Nandha Infotech Pvt. Ltd.</p></div><span>1 month</span></li><li><div><h3>Full Stack Development Intern</h3><p>Nandha Infotech Pvt. Ltd.</p></div><span>2 weeks</span></li><li><div><h3>AI Intern</h3><p>Adriot Technologies Pvt. Ltd.</p></div><span>10 days</span></li><li><div><h3>Embedded &amp; IoT Intern</h3><p>Village Technology School</p></div><span></span></li></ul></section>
+<section id="skills"><h2>Skills</h2><ul class="tags"><li>Full-Stack Development</li><li>MERN Stack</li><li>Artificial Intelligence &amp; Machine Learning</li><li>Data Analytics</li><li>Prompt Engineering</li><li>UI/UX Design</li><li>IoT &amp; Embedded Systems</li></ul><h3 class="sub">Professional skills</h3><ul class="tags"><li>Leadership</li><li>Communication</li><li>Creative Thinking</li><li>Time Management</li></ul></section>
+<section id="education"><h2>Education</h2><ul class="rows">
+<li><div><h3>B.Tech, Artificial Intelligence and Data Science</h3><p>CSI College of Engineering, Ketti</p></div><span>2023 – 2027</span></li>
+<li><div><h3>Higher Secondary Certificate</h3><p>CSI Higher Secondary School, Kotagiri</p></div><span>2023</span></li></ul></section>
+<section id="certifications"><h2>Certifications</h2><ul class="rows"><li>Oracle AI Foundations Certification</li><li>Oracle Data Foundations Certification</li><li>Oracle Cloud Infrastructure Certification</li><li>AI Internship Certificate, Adriot Technologies</li><li>Full Stack Internship Certificate, Nandha Infotech</li><li>Embedded &amp; IoT Internship Certificate</li></ul><h3 class="sub">Languages</h3><p>Tamil and English: read, write, speak</p></section>
+<section id="contact" class="contact"><h2>Contact</h2>
+<p><span>johnpaul20626@gmail.com</span><button data-c="johnpaul20626@gmail.com">Copy email</button></p>
+<p>Tamil Nadu, India</p></section>
+<footer>John Paul G</footer></div>
+<script>
+document.querySelectorAll("button[data-c]").forEach(b=>b.onclick=()=>{const t=b.textContent;const sel=()=>getSelection().selectAllChildren(b.previousElementSibling);
+(navigator.clipboard?navigator.clipboard.writeText(b.dataset.c):Promise.reject()).then(()=>{b.textContent="Copied";setTimeout(()=>b.textContent=t,1500)}).catch(sel)});
+</script>
+</body>
+</html>
